@@ -1,5 +1,7 @@
 # Dashboard Financeiro - Power BI
 
+<img width="886" height="497" alt="Image" src="https://github.com/user-attachments/assets/014e98f5-37de-4dc6-b63c-9dd816b1ba95" />
+
 Este projeto foi criado para acompanhar indicadores financeiros no Power BI, usando uma base em Excel com informacoes de receitas, despesas, impostos, lucro, bancos, formas de pagamento, transacoes e resultados por periodo.
 
 A principal ideia do dashboard e transformar dados financeiros em uma visao clara e objetiva, facilitando a leitura de quanto entrou, quanto saiu, qual foi o lucro, a margem de lucro e como as movimentacoes se comportaram ao longo dos meses.
